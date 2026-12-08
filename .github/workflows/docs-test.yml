@@ -3,7 +3,7 @@ name: Documentation tests
 
 on:
     push:
-        branches: [main]
+        branches: [main, ci-validate-apt-update]
     pull_request:
         branches: [main]
 
